@@ -1,0 +1,5 @@
+go.mod
+caddy-grpc-test
+go.sum
+bundle.js
+node_modules

@@ -1,0 +1,19 @@
+{
+  "name": "testdata",
+  "version": "1.0.0",
+  "main": "helloworld_grpc_web_pb.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "google-protobuf": "^4.0.0",
+    "grpc-web": "^2.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.10"
+  }
+}
